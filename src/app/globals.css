@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-cormorant);
+
+  --color-paper: #f7f3ec;
+  --color-paper-deep: #efe7db;
+  --color-ink: #161311;
+  --color-ink-soft: #453d36;
+  --color-muted: #7c7167;
+  --color-line: #ded4c5;
+  --color-clay: #a9562b;
+  --color-clay-deep: #7f3d1d;
+  --color-sage: #68765f;
+  --color-sage-soft: #e6e9df;
+  --color-gold: #c29a57;
+}
+
+:root {
+  --background: #f7f3ec;
+  --foreground: #161311;
+}
+
+* {
+  border-color: var(--color-line);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+::selection {
+  background: #a9562b;
+  color: #fffaf3;
+}
+
+.font-display {
+  font-family: var(--font-cormorant), Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+.site-container {
+  width: 100%;
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .site-container {
+    padding-inline: 2rem;
+  }
+}
+
+.hairline {
+  border-top: 1px solid var(--color-line);
+}
+
+.paper-card {
+  background: #fffdf8;
+  border: 1px solid var(--color-line);
+}
+
+.eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--color-clay);
+}
+
+.link-underline {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: #c9b9a3;
+}
+
+.link-underline:hover {
+  text-decoration-color: var(--color-clay);
+}
+
+.prose-editorial h2,
+.prose-editorial h3 {
+  font-family: var(--font-cormorant), Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+.template-grid {
+  background-image: radial-gradient(#ded4c5 0.7px, transparent 0.7px);
+  background-size: 18px 18px;
+}
